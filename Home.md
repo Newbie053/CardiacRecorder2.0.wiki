@@ -47,10 +47,10 @@ https://drive.google.com/file/d/11X1lZQNtGcDQa_Gibxh5x8BECmGaxAo3/view?usp=drive
 
 
 
-### <ins> **UI Test video link:** </ins>
+### <ins> **UI Test Screen video link:** </ins>
 https://drive.google.com/file/d/1AEoAghtg44mg2_Bv0KcZaTmo-x0bMQFf/view?usp=drive_link
 
-### <ins> **UI Test screen video link:** </ins>
+### <ins> **UI Test video link:** </ins>
 https://drive.google.com/file/d/1Ibi8heTpsAbxQHzRqmn_wTareLvhLAkw/view?usp=drive_link
 
 ### <ins> **App Test video link:** </ins>
