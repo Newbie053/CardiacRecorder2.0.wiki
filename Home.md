@@ -2,7 +2,7 @@ A demo of an app running on android platform that can store blood pressure and h
 
 | Dipto Saha | Rafia Shahrin|
 |---------|---------|
-| ![Dipto](https://github.com/Newbie053/image/blob/main/dipto.jpg) | ![Rafia](https://github.com/Newbie053/image/blob/main/20230523_173014.jpg) |
+| <img src = "https://github.com/Newbie053/image/blob/main/dipto.jpg" alt = "Main Activity" title = "Main Activity" width = "270" > |<img src = "https://github.com/Newbie053/image/blob/main/20230523_173014.jpg" alt = "Main Activity" title = "Main Activity" width = "270" >  |
 | Roll - 1907053 | Roll - 19070034 |
 |  Github profile - https://github.com/Newbie053|Github Profile - profile link - https://github.com/Rafia06| 
 
